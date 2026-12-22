@@ -153,7 +153,3 @@ Untuk mencoba simulator interaktif, kami membuka `demo/simulator.html` secara lo
 
 - A. De Luca dan R. Mattone, [Sensorless Robot Collision Detection and Hybrid Force/Motion Control](https://doi.org/10.1109/ROBOT.2005.1570247), IEEE ICRA, 2005.
 - D. Lim, M.-J. Kim, J. Cha, dan J. Park, [MOB-Net: Limb-modularized Uncertainty Torque Learning of Humanoids for Sensorless External Torque Estimation](https://doi.org/10.1177/02783649241260428), *The International Journal of Robotics Research*, 2025. Lihat juga [pracetak terbuka](https://arxiv.org/html/2402.11221v2), Bagian 3.4 dan 4.3. V3 mengadaptasi kompensasi ketidakpastian untuk model 2R dengan ensemble MLP; proyek ini bukan reproduksi arsitektur GRU humanoid pada paper tersebut.
-
-## Pernyataan penggunaan AI generatif
-
-Kami menggunakan ChatGPT untuk membantu implementasi algoritma, rancangan eksperimen, revisi kode, analisis, dokumentasi, dan animasi. Kami mereproduksi benchmark Windows sebagai anggota proyek. Pekerjaan kami berbasis simulasi dan tidak mengklaim validasi pada robot fisik.
