@@ -1,4 +1,3 @@
-"""Export an offline, interactive replay of all 14 fixed held-out scenarios."""
 import argparse,json
 from pathlib import Path
 import numpy as np
