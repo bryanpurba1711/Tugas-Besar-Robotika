@@ -1,4 +1,3 @@
-"""Vertical-plane 2R rigid-body model. Angles are measured from the horizontal."""
 from dataclasses import dataclass
 import math
 
