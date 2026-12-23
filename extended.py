@@ -1,4 +1,3 @@
-"""Expanded benchmark. All tuning uses development seeds; test seeds stay separate."""
 import argparse
 import csv
 import json
