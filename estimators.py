@@ -1,4 +1,3 @@
-"""Momentum residual and learned compensation."""
 from copy import deepcopy
 import warnings
 
