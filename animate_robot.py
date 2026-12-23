@@ -1,9 +1,3 @@
-"""Generate an MP4 from fixed held-out V3 simulations and saved checkpoints.
-
-No retraining, threshold changes, or selection of visually favorable trajectories.
-The arm shows measured angles; torque injection is at the joints, not a contact model.
-Requires ffmpeg on PATH for MP4 output.
-"""
 import argparse
 import json
 from pathlib import Path
