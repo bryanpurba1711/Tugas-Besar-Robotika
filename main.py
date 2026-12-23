@@ -1,4 +1,3 @@
-"""Run the 2R simulation, demonstrate the estimators, and reproduce the study."""
 import argparse
 import csv
 import json
