@@ -1,4 +1,3 @@
-"""Causal, one sample at a time observer and MLP with persistent states."""
 import math
 import numpy as np
 from dynamics import DT, NOMINAL
