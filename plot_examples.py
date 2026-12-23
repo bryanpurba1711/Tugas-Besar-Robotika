@@ -1,4 +1,3 @@
-"""Render fixed example traces after the extended benchmark (no selection by appearance)."""
 import argparse
 import json
 from pathlib import Path
