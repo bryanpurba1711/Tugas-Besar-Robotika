@@ -1,13 +1,14 @@
 # Estimasi Torsi Tabrakan Eksternal Tanpa Sensor pada Manipulator Robot Planar
 
-**EL4033 Robotika — Perbandingan Generalized Momentum Observer (GMO) dan Estimator Torsi Berbasis MLP (V3) 
-Academic Year 2026/2027**
-Group Member : 
-13223065 - Bryan R. Ryanto Purba 
-13223047 - Fahim Muhammad Kanigoro 
-13223091 - Deven Zie M. S. 
-13223055 - Tita Athalia Cahyadewi
-13223037 - Abdurrahman Malik
+**EL4033 Robotika — Perbandingan Generalized Momentum Observer (GMO) dan Estimator Torsi Berbasis MLP (V3)**  
+**Academic Year 2026/2027**
+
+**Group Member:**
+- 13223065 - Bryan R. Ryanto Purba
+- 13223047 - Fahim Muhammad Kanigoro
+- 13223091 - Deven Zie M. S.
+- 13223055 - Tita Athalia Cahyadewi
+- 13223037 - Abdurrahman Malik
 
 Dalam proyek ini, kami menyimulasikan manipulator dua tautan dengan dua sendi (2R) pada bidang vertikal. Kami membandingkan Generalized Momentum Observer (GMO) dengan kompensasi ketidakpastian berbasis Multi-Layer Perceptron (MLP) dan ensemble tiga MLP. Kami menggunakan istilah *sensorless* karena memperkirakan torsi eksternal tanpa sensor gaya/torsi eksternal, berdasarkan posisi sendi, kecepatan sendi, dan torsi motor yang terukur.
 
