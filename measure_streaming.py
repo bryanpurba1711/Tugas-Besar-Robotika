@@ -1,4 +1,3 @@
-"""Repeat the timing-only part of the frozen benchmark."""
 import argparse,json
 from pathlib import Path
 import joblib
